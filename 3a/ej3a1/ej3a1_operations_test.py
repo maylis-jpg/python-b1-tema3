@@ -1,5 +1,5 @@
 import pytest
-import ej3a1_operations
+from . import ej3a1_operations
 
 
 def test_sumar():

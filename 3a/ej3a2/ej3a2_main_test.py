@@ -1,4 +1,4 @@
-from ej3a2_main import arithmetic, geometry
+from .ej3a2_main import arithmetic, geometry
 
 # archivo: test_arithmetic.py
 def test_square_root():
